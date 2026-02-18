@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    /* CodexLab Theme - Champagne & Wine */
+    --background: 38 50% 92%;
+    --foreground: 348 88% 14%;
+    --card: 40 55% 85%;
+    --card-foreground: 348 88% 14%;
+    --popover: 38 50% 92%;
+    --popover-foreground: 348 88% 14%;
+    --primary: 347 66% 28%;
+    --primary-foreground: 38 50% 95%;
+    --secondary: 40 55% 85%;
+    --secondary-foreground: 348 88% 14%;
+    --muted: 38 35% 87%;
+    --muted-foreground: 348 30% 35%;
+    --accent: 39 65% 79%;
+    --accent-foreground: 348 88% 14%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 38 30% 78%;
+    --input: 38 30% 78%;
+    --ring: 347 66% 28%;
+    --chart-1: 347 66% 28%;
+    --chart-2: 39 65% 79%;
+    --chart-3: 348 88% 14%;
+    --chart-4: 40 55% 85%;
+    --chart-5: 348 50% 22%;
+    --radius: 0.75rem;
+    --sidebar-background: 348 95% 4%;
+    --sidebar-foreground: 38 50% 92%;
+    --sidebar-primary: 347 66% 28%;
+    --sidebar-primary-foreground: 38 50% 95%;
+    --sidebar-accent: 348 80% 10%;
+    --sidebar-accent-foreground: 38 50% 92%;
+    --sidebar-border: 348 60% 15%;
+    --sidebar-ring: 347 66% 28%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
